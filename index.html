@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>防爆器租用方案｜家庭安全守護</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:"Microsoft JhengHei",sans-serif;
+  background:#0f1115;
+  color:#fff;
+  line-height:1.7;
+}
+
+.hero{
+  position:relative;
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.78)),
+    url('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1400&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 20px;
+}
+
+.hero-inner{
+  max-width:1100px;
+  width:100%;
+}
+
+.badge{
+  display:inline-block;
+  background:#d40000;
+  color:#fff;
+  padding:8px 18px;
+  border-radius:50px;
+  font-size:15px;
+  margin-bottom:20px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+.hero h1{
+  font-size:58px;
+  line-height:1.2;
+  font-weight:900;
+  margin-bottom:20px;
+}
+
+.hero h1 span{
+  color:#ffbf00;
+}
+
+.hero p{
+  font-size:22px;
+  color:#e5e5e5;
+  max-width:800px;
+  margin-bottom:35px;
+}
+
+.hero-btns{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.btn{
+  display:inline-block;
+  padding:16px 28px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.btn-primary{
+  background:#17a34a;
+  color:#fff;
+}
+
+.btn-primary:hover{
+  background:#13833c;
+}
+
+.btn-secondary{
+  border:2px solid #fff;
+  color:#fff;
+}
+
+.btn-secondary:hover{
+  background:#fff;
+  color:#000;
+}
+
+.section{
+  padding:80px 20px;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.title h2{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.title p{
+  color:#cfcfcf;
+  font-size:18px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#1b1f27;
+  border-radius:20px;
+  padding:30px;
+  border:1px solid rgba(255,255,255,.08);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#ffbf00;
+}
+
+.card h3{
+  color:#ffbf00;
+  margin-bottom:15px;
+  font-size:24px;
+}
+
+.card p{
+  color:#ddd;
+}
+
+.price-section{
+  background:#12151b;
+}
+
+.price-box{
+  background:#1c212c;
+  border-radius:25px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  margin-top:40px;
+}
+
+.price-item{
+  padding:50px 30px;
+  text-align:center;
+}
+
+.price-item:first-child{
+  border-right:1px solid rgba(255,255,255,.08);
+}
+
+.price-label{
+  font-size:24px;
+  margin-bottom:15px;
+  color:#ccc;
+}
+
+.price{
+  font-size:68px;
+  font-weight:900;
+  color:#ffbf00;
+}
+
+.price small{
+  font-size:28px;
+}
+
+.price-note{
+  margin-top:12px;
+  color:#ddd;
+}
+
+.install{
+  background:#171a20;
+}
+
+.install-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.install-card{
+  background:#20252f;
+  border-radius:20px;
+  padding:35px;
+}
+
+.install-card h3{
+  color:#ffbf00;
+  margin-bottom:15px;
+  font-size:28px;
+}
+
+.install-card p{
+  color:#ddd;
+}
+
+.cta{
+  background:linear-gradient(135deg,#13833c,#1db954);
+  text-align:center;
+  padding:90px 20px;
+}
+
+.cta h2{
+  font-size:50px;
+  margin-bottom:20px;
+}
+
+.cta p{
+  max-width:800px;
+  margin:auto;
+  font-size:20px;
+  margin-bottom:35px;
+}
+
+.cta .btn{
+  background:#fff;
+  color:#13833c;
+  font-size:20px;
+}
+
+.footer{
+  background:#0b0d11;
+  padding:40px 20px;
+  text-align:center;
+  color:#aaa;
+}
+
+.notice{
+  margin-top:15px;
+  font-size:14px;
+  color:#888;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+  font-size:40px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+.title h2{
+  font-size:32px;
+}
+
+.price-box{
+  grid-template-columns:1fr;
+}
+
+.price-item:first-child{
+  border-right:none;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.cta h2{
+  font-size:36px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-inner">
+
+<div class="badge">
+即日起｜防爆器租用方案
+</div>
+
+<h1>
+真正懂安全的人，<br>
+不是等<span>出事才補救！</span>
+</h1>
+
+<p>
+每月只要 NT$100，24 小時守護全家瓦斯安全。<br>
+買不如租，讓更多家庭都能輕鬆擁有安全防護。
+</p>
+
+<div class="hero-btns">
+<a href="tel:0938657867" class="btn btn-primary">
+立即預約安裝
+</a>
+
+<a href="#plan" class="btn btn-secondary">
+了解方案內容
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+<div class="container">
+
+<div class="title">
+<h2>為什麼越來越多人選擇租用？</h2>
+<p>
+安全不一定要一次花大錢，也能輕鬆擁有。
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>✔ 自動安全防護</h3>
+<p>
+當偵測到瓦斯異常或外洩時，自動切斷瓦斯來源，降低危險風險。
+</p>
+</div>
+
+<div class="card">
+<h3>✔ 即裝即用</h3>
+<p>
+桶裝瓦斯更換時即可同步安裝，快速方便，不影響日常使用。
+</p>
+</div>
+
+<div class="card">
+<h3>✔ 全年守護</h3>
+<p>
+24 小時持續防護，讓家人每天都更安心。
+</p>
+</div>
+
+<div class="card">
+<h3>✔ 適合家庭與店家</h3>
+<p>
+適用家庭、租屋族、小吃店、長輩家庭等多種場景。
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section price-section" id="plan">
+
+<div class="container">
+
+<div class="title">
+<h2>租用方案</h2>
+<p>
+降低一次性負擔，輕鬆擁有瓦斯安全防護
+</p>
+</div>
+
+<div class="price-box">
+
+<div class="price-item">
+<div class="price-label">每月租金</div>
+<div class="price">
+<small>NT$</small>100
+</div>
+<div class="price-note">
+輕鬆守護全家安全
+</div>
+</div>
+
+<div class="price-item">
+<div class="price-label">押金</div>
+<div class="price">
+<small>NT$</small>500
+</div>
+<div class="price-note">
+租滿一年全額退還
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section install">
+
+<div class="container">
+
+<div class="title">
+<h2>安裝說明</h2>
+<p>
+依不同瓦斯使用方式，提供對應安裝方案
+</p>
+</div>
+
+<div class="install-grid">
+
+<div class="install-card">
+<h3>桶裝瓦斯用戶</h3>
+<p>
+更換瓦斯桶時即可同步安裝，快速方便。
+</p>
+</div>
+
+<div class="install-card">
+<h3>天然瓦斯用戶</h3>
+<p>
+需由專業技師到府安裝。<br><br>
+安裝費 NT$1000 元。
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>讓安全，從現在開始</h2>
+
+<p>
+真正懂得保護家的人，<br>
+不是等事情發生後才處理，<br>
+而是願意提前替家人多想一步。
+</p>
+
+<a href="tel:0938657867" class="btn">
+立即私訊客服｜0938-657-867
+</a>
+
+<div class="notice">
+名額有限，額滿為止。
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div>
+防爆器租用企劃｜家庭安全守護方案
+</div>
+
+<div class="notice">
+Copyright © 2026 All Rights Reserved.
+</div>
+
+</footer>
+
+</body>
+</html>

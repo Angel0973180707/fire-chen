@@ -7,24 +7,31 @@
 <title>防爆器租用方案｜家庭安全守護</title>
 
 <style>
+
 *{
   margin:0;
   padding:0;
   box-sizing:border-box;
 }
 
+html{
+  scroll-behavior:smooth;
+}
+
 body{
   font-family:"Microsoft JhengHei",sans-serif;
   background:#0f1115;
   color:#fff;
-  line-height:1.7;
+  line-height:1.8;
 }
+
+/* HERO */
 
 .hero{
   position:relative;
   min-height:100vh;
   background:
-    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.78)),
+    linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.82)),
     url('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1400&auto=format&fit=crop');
   background-size:cover;
   background-position:center;
@@ -43,19 +50,19 @@ body{
   display:inline-block;
   background:#d40000;
   color:#fff;
-  padding:8px 18px;
+  padding:10px 20px;
   border-radius:50px;
   font-size:15px;
-  margin-bottom:20px;
   font-weight:bold;
   letter-spacing:1px;
+  margin-bottom:25px;
 }
 
 .hero h1{
-  font-size:58px;
+  font-size:64px;
   line-height:1.2;
   font-weight:900;
-  margin-bottom:20px;
+  margin-bottom:25px;
 }
 
 .hero h1 span{
@@ -64,9 +71,9 @@ body{
 
 .hero p{
   font-size:22px;
-  color:#e5e5e5;
-  max-width:800px;
-  margin-bottom:35px;
+  color:#ededed;
+  max-width:850px;
+  margin-bottom:40px;
 }
 
 .hero-btns{
@@ -77,20 +84,20 @@ body{
 
 .btn{
   display:inline-block;
-  padding:16px 28px;
-  border-radius:12px;
+  padding:16px 30px;
+  border-radius:14px;
   text-decoration:none;
   font-weight:bold;
   transition:.3s;
 }
 
 .btn-primary{
-  background:#17a34a;
+  background:#16a34a;
   color:#fff;
 }
 
 .btn-primary:hover{
-  background:#13833c;
+  background:#11863c;
 }
 
 .btn-secondary{
@@ -103,8 +110,10 @@ body{
   color:#000;
 }
 
+/* SECTION */
+
 .section{
-  padding:80px 20px;
+  padding:90px 20px;
 }
 
 .container{
@@ -114,7 +123,7 @@ body{
 
 .title{
   text-align:center;
-  margin-bottom:50px;
+  margin-bottom:55px;
 }
 
 .title h2{
@@ -127,16 +136,18 @@ body{
   font-size:18px;
 }
 
+/* CARD */
+
 .cards{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
   gap:25px;
 }
 
 .card{
   background:#1b1f27;
-  border-radius:20px;
-  padding:30px;
+  border-radius:22px;
+  padding:32px;
   border:1px solid rgba(255,255,255,.08);
   transition:.3s;
 }
@@ -156,6 +167,8 @@ body{
   color:#ddd;
 }
 
+/* PRICE */
+
 .price-section{
   background:#12151b;
 }
@@ -170,7 +183,7 @@ body{
 }
 
 .price-item{
-  padding:50px 30px;
+  padding:55px 30px;
   text-align:center;
 }
 
@@ -180,24 +193,26 @@ body{
 
 .price-label{
   font-size:24px;
-  margin-bottom:15px;
   color:#ccc;
+  margin-bottom:15px;
 }
 
 .price{
-  font-size:68px;
+  font-size:72px;
   font-weight:900;
   color:#ffbf00;
 }
 
 .price small{
-  font-size:28px;
+  font-size:30px;
 }
 
 .price-note{
-  margin-top:12px;
+  margin-top:15px;
   color:#ddd;
 }
+
+/* INSTALL */
 
 .install{
   background:#171a20;
@@ -205,14 +220,14 @@ body{
 
 .install-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
   gap:30px;
 }
 
 .install-card{
   background:#20252f;
-  border-radius:20px;
-  padding:35px;
+  border-radius:22px;
+  padding:38px;
 }
 
 .install-card h3{
@@ -225,21 +240,29 @@ body{
   color:#ddd;
 }
 
+/* QA */
+
+.qa{
+  background:#11141a;
+}
+
+/* CTA */
+
 .cta{
   background:linear-gradient(135deg,#13833c,#1db954);
   text-align:center;
-  padding:90px 20px;
+  padding:100px 20px;
 }
 
 .cta h2{
-  font-size:50px;
+  font-size:52px;
   margin-bottom:20px;
 }
 
 .cta p{
   max-width:800px;
   margin:auto;
-  font-size:20px;
+  font-size:21px;
   margin-bottom:35px;
 }
 
@@ -249,23 +272,27 @@ body{
   font-size:20px;
 }
 
+.notice{
+  margin-top:18px;
+  font-size:14px;
+  color:#d8f3df;
+}
+
+/* FOOTER */
+
 .footer{
   background:#0b0d11;
-  padding:40px 20px;
+  padding:45px 20px;
   text-align:center;
   color:#aaa;
 }
 
-.notice{
-  margin-top:15px;
-  font-size:14px;
-  color:#888;
-}
+/* MOBILE */
 
 @media(max-width:768px){
 
 .hero h1{
-  font-size:40px;
+  font-size:42px;
 }
 
 .hero p{
@@ -286,14 +313,17 @@ body{
 }
 
 .cta h2{
-  font-size:36px;
+  font-size:38px;
 }
 
 }
+
 </style>
 </head>
 
 <body>
+
+<!-- HERO -->
 
 <section class="hero">
 
@@ -314,6 +344,7 @@ body{
 </p>
 
 <div class="hero-btns">
+
 <a href="tel:0938657867" class="btn btn-primary">
 立即預約安裝
 </a>
@@ -321,13 +352,17 @@ body{
 <a href="#plan" class="btn btn-secondary">
 了解方案內容
 </a>
+
 </div>
 
 </div>
 
 </section>
 
+<!-- FEATURES -->
+
 <section class="section">
+
 <div class="container">
 
 <div class="title">
@@ -370,7 +405,10 @@ body{
 </div>
 
 </div>
+
 </section>
+
+<!-- PRICE -->
 
 <section class="section price-section" id="plan">
 
@@ -386,23 +424,35 @@ body{
 <div class="price-box">
 
 <div class="price-item">
-<div class="price-label">每月租金</div>
+
+<div class="price-label">
+每月租金
+</div>
+
 <div class="price">
 <small>NT$</small>100
 </div>
+
 <div class="price-note">
 輕鬆守護全家安全
 </div>
+
 </div>
 
 <div class="price-item">
-<div class="price-label">押金</div>
+
+<div class="price-label">
+押金
+</div>
+
 <div class="price">
 <small>NT$</small>500
 </div>
+
 <div class="price-note">
 租滿一年全額退還
 </div>
+
 </div>
 
 </div>
@@ -410,6 +460,8 @@ body{
 </div>
 
 </section>
+
+<!-- INSTALL -->
 
 <section class="section install">
 
@@ -445,9 +497,76 @@ body{
 
 </section>
 
+<!-- QA -->
+
+<section class="section qa">
+
+<div class="container">
+
+<div class="title">
+<h2>瓦斯安全 Q&A</h2>
+<p>
+先了解，再安心使用
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Q1｜為什麼需要防爆器？</h3>
+<p>
+瓦斯外洩初期不一定容易察覺，防爆器可在異常時協助切斷瓦斯來源，降低危險發生的機率。
+</p>
+</div>
+
+<div class="card">
+<h3>Q2｜桶裝瓦斯可以使用嗎？</h3>
+<p>
+可以。桶裝瓦斯用戶可在更換瓦斯桶時同步安裝，操作方便，不影響日常使用。
+</p>
+</div>
+
+<div class="card">
+<h3>Q3｜天然瓦斯可以安裝嗎？</h3>
+<p>
+可以，但天然瓦斯需由專業技師到府安裝，安裝費 NT$1000 元。
+</p>
+</div>
+
+<div class="card">
+<h3>Q4｜租用和購買有什麼不同？</h3>
+<p>
+租用方案降低一次性負擔，每月 NT$100，押金 NT$500，租滿一年可全額退還押金。
+</p>
+</div>
+
+<div class="card">
+<h3>Q5｜適合哪些家庭？</h3>
+<p>
+適合有長輩、小孩、租屋族、使用桶裝瓦斯家庭、小吃店與重視居家安全的使用者。
+</p>
+</div>
+
+<div class="card">
+<h3>Q6｜安裝後還需要注意什麼？</h3>
+<p>
+仍建議保持通風、定期檢查瓦斯管線、使用後關閉瓦斯，讓設備防護與日常習慣一起守護安全。
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
 <section class="cta">
 
-<h2>讓安全，從現在開始</h2>
+<h2>
+讓安全，從現在開始
+</h2>
 
 <p>
 真正懂得保護家的人，<br>
@@ -464,6 +583,8 @@ body{
 </div>
 
 </section>
+
+<!-- FOOTER -->
 
 <footer class="footer">
 
